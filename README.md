@@ -7,7 +7,7 @@
 </p>
 
 # T3 Gemstone Challenge · Edge AI
-
+naber la
  [![T3 Foundation](./.meta/t3-foundation.svg)](https://www.t3vakfi.org) [![Dokümantasyon](https://img.shields.io/badge/Dok%C3%BCmantasyon-gray?style=flat&logo=Mintlify)](https://docs.t3gemstone.org/tr/competitions/t3-gemstone-challenge/edge-ai/overview) [![Lisans](https://img.shields.io/badge/Lisans-MIT-blue.svg)](#lisans) [![Kart](https://img.shields.io/badge/Kart-T3_Gemstone_O1-0b7285?style=flat)](https://docs.t3gemstone.org/tr/boards/o1/introduction) [![SoC](https://img.shields.io/badge/SoC-TI_AM67A_·_J722S-d9480f?style=flat&logo=texasinstruments&logoColor=white)](https://www.ti.com/product/AM67A) [![Edge AI SDK](https://img.shields.io/badge/Edge_AI_SDK-11.0-5f3dc4?style=flat)](https://www.ti.com/tool/PROCESSOR-SDK-AM67A) [![Python](https://img.shields.io/badge/Python-3.10+-3776ab?style=flat&logo=python&logoColor=white)](https://www.python.org/) [![Tema](https://img.shields.io/badge/Tema-Edge_AI-2f9e44?style=flat)](https://docs.t3gemstone.org/tr/competitions/t3-gemstone-challenge/edge-ai/task) [![Son teslim](https://img.shields.io/badge/Son_teslim-20_Aral%C4%B1k_2026-e8590c?style=flat)](#takvim)
 
 ## Nedir?
